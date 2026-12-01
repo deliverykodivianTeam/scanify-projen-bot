@@ -1,0 +1,80 @@
+{
+  "name": "Inventory Module (Medopharm)",
+  "automation_id": "",
+  "control_type": "Window",
+  "class_name": "inv2017x9c000000",
+  "control_id": 789243,
+  "rect": {
+    "left": 0,
+    "top": 0,
+    "right": 0,
+    "bottom": 0
+  },
+  "text": "Inventory Module (Medopharm)",
+  "children": [
+    {
+      "name": "",
+      "automation_id": "",
+      "control_type": "Group",
+      "class_name": "inv2017x9c000000",
+      "control_id": 0,
+      "rect": {
+        "left": -48002,
+        "top": -47021,
+        "right": 1149,
+        "bottom": -46985
+      },
+      "text": "",
+      "children": [],
+      "skipped_offscreen": true
+    },
+    {
+      "name": "Inventory Module (Medopharm)",
+      "automation_id": "",
+      "control_type": "Pane",
+      "class_name": "inv2017x9c000000",
+      "control_id": 0,
+      "rect": {
+        "left": -48000,
+        "top": -48000,
+        "right": -46080,
+        "bottom": -47020
+      },
+      "text": "Inventory Module (Medopharm)",
+      "children": [],
+      "skipped_offscreen": true
+    },
+    {
+      "name": "",
+      "automation_id": "",
+      "control_type": "TitleBar",
+      "class_name": "",
+      "control_id": null,
+      "rect": {
+        "left": -47964,
+        "top": -47996,
+        "right": -47656,
+        "bottom": -47954
+      },
+      "text": "",
+      "children": [],
+      "skipped_offscreen": true
+    },
+    {
+      "name": "Application",
+      "automation_id": "",
+      "control_type": "MenuBar",
+      "class_name": "",
+      "control_id": null,
+      "rect": {
+        "left": -31992,
+        "top": -31992,
+        "right": -30712,
+        "bottom": -31973
+      },
+      "text": "Application",
+      "children": [],
+      "skipped_offscreen": true
+    }
+  ]
+}

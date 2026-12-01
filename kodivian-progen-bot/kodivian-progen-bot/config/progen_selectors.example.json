@@ -1,0 +1,60 @@
+{
+  "_comment": "Populate these fields after running `python tools/inspect_progen.py --title Progen --backend both`.",
+  "configured": false,
+  "backend": "uia",
+  "main_window": {
+    "title_re": ".*Progen.*"
+  },
+  "login_window": {
+    "title_re": ".*Progen.*Login.*",
+    "username": { "auto_id": "txtUsername", "control_type": "Edit" },
+    "password": { "auto_id": "txtPassword", "control_type": "Edit" },
+    "company": { "auto_id": "cmbCompany", "control_type": "ComboBox", "optional": true },
+    "branch": { "auto_id": "cmbBranch", "control_type": "ComboBox", "optional": true },
+    "login_button": { "auto_id": "btnLogin", "title": "Login", "control_type": "Button" }
+  },
+  "navigation": {
+    "home_indicator": { "auto_id": "mnuMain", "control_type": "MenuBar" },
+    "open_invoice_shortcut": "^p",
+    "open_invoice_menu": { "title": "Purchase Invoice", "control_type": "MenuItem" },
+    "duplicate_search_shortcut": "^f",
+    "duplicate_search_menu": { "title": "Invoice Register", "control_type": "MenuItem" }
+  },
+  "duplicate_search": {
+    "vendor_filter": { "auto_id": "txtSearchVendor", "control_type": "Edit", "optional": true },
+    "invoice_no_filter": { "auto_id": "txtSearchInvoiceNo", "control_type": "Edit" },
+    "search_button": { "auto_id": "btnSearch", "title": "Search", "control_type": "Button" },
+    "result_voucher_field": { "auto_id": "lblFoundVoucherNo", "control_type": "Text" },
+    "close_button": { "auto_id": "btnCloseSearch", "title": "Close", "control_type": "Button", "optional": true }
+  },
+  "invoice_screen": {
+    "screen_title_re": ".*Purchase.*Invoice.*",
+    "vendor_field": { "auto_id": "txtVendor", "control_type": "Edit" },
+    "invoice_number_field": { "auto_id": "txtInvoiceNo", "control_type": "Edit" },
+    "invoice_date_field": { "auto_id": "dtpInvoiceDate", "control_type": "Edit" },
+    "due_date_field": { "auto_id": "dtpDueDate", "control_type": "Edit", "optional": true },
+    "remarks_field": { "auto_id": "txtRemarks", "control_type": "Edit", "optional": true },
+    "total_amount_field": { "auto_id": "txtTotalAmount", "control_type": "Edit", "optional": true },
+    "save_button": { "auto_id": "btnSave", "title": "Save", "control_type": "Button" },
+    "cancel_button": { "auto_id": "btnCancel", "title": "Cancel", "control_type": "Button", "optional": true }
+  },
+  "line_grid": {
+    "entry_mode": "tab_grid",
+    "grid_container": { "auto_id": "dgvLineItems", "control_type": "Table" },
+    "add_row_button": { "auto_id": "btnAddRow", "control_type": "Button", "optional": true },
+    "row_next_key": "{ENTER}",
+    "cell_next_key": "{TAB}",
+    "columns_order": ["item_code", "description", "quantity", "unit_price", "tax_rate", "line_total"]
+  },
+  "attachment": {
+    "attach_button": { "auto_id": "btnAttachPdf", "title": "Attach", "control_type": "Button" },
+    "dialog_title_re": ".*Open.*",
+    "attached_filename_indicator": { "auto_id": "lblAttachedFile", "control_type": "Text", "optional": true }
+  },
+  "confirmation": {
+    "popup_confirm_buttons": ["OK", "Yes", "Proceed"],
+    "voucher_number_field": { "auto_id": "lblVoucherNo", "control_type": "Text" },
+    "voucher_regex": "(?:Voucher\\s*(?:No|Number|#)?\\s*[:\\-]?\\s*)([A-Z0-9\\-/]+)",
+    "popup_ok_button": { "title": "OK", "control_type": "Button", "optional": true }
+  }
+}
