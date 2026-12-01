@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kodivian-progen-bot"
+version = "0.1.0"
+description = "Kodivian Scanify Desktop Posting Bot for Progen ERP (Scenario 2)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.7.0",
+    "httpx>=0.27.0",
+    "python-dotenv>=1.0.1",
+    "cryptography>=42.0.0",
+    "pillow>=10.3.0",
+    "pywinauto>=0.6.8",
+    "uiautomation>=2.0.18",
+    "pywin32>=306",
+]
+
+[project.optional-dependencies]
+ocr = ["pytesseract>=0.3.10"]
+dev = ["pytest>=8.0.0", "pyinstaller>=6.6.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
