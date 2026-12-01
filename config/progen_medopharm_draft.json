@@ -1,0 +1,79 @@
+{
+  "_comment": "Medopharm Progen Visual FoxPro (Inventory Module -> Purchase/Expense Voucher Direct) selectors mapped from UIA captures 093237 and 094259. Pending Attachments modal verification before setting configured=true.",
+  "configured": false,
+  "backend": "uia",
+  "main_window": {
+    "title_re": ".*Inventory Module.*Medopharm.*"
+  },
+  "login_window": {
+    "title_re": ".*Login.*",
+    "username": { "title": "Text1", "control_type": "Edit" },
+    "password": { "title": "Text2", "control_type": "Edit" },
+    "login_button": { "title": "Login", "control_type": "Button" }
+  },
+  "navigation": {
+    "home_indicator": { "title": "New", "control_type": "Button", "top_min": 80, "top_max": 160 },
+    "open_invoice_shortcut": "",
+    "open_invoice_menu": { "title": "New", "control_type": "Button", "top_min": 80, "top_max": 160 },
+    "duplicate_search_shortcut": "",
+    "duplicate_search_menu": { "title": "Find", "control_type": "Button", "top_min": 80, "top_max": 160 }
+  },
+  "duplicate_search": {
+    "enabled": false,
+    "invoice_no_filter": { "title": "Text26", "control_type": "Edit", "top_min": 280, "top_max": 340, "left_min": 1100, "left_max": 1450 },
+    "search_button": { "title": "Find", "control_type": "Button", "top_min": 80, "top_max": 160 },
+    "result_voucher_field": { "title": "Text5", "control_type": "Edit", "top_min": 120, "top_max": 180, "left_min": 1400, "left_max": 1620 }
+  },
+  "invoice_screen": {
+    "screen_title_re": ".*Inventory Module.*Medopharm.*",
+    "confirm_after_field_key": "{TAB}",
+    "bill_from_combo": { "title": "Combo1", "control_type": "ComboBox", "top_min": 195, "top_max": 260, "left_min": 1650, "left_max": 1890 },
+    "invoice_type_combo": { "title": "Combo2", "control_type": "ComboBox", "top_min": 240, "top_max": 310, "left_min": 1100, "left_max": 1450 },
+    "vendor_field": { "title": "Text6", "control_type": "Edit", "top_min": 245, "top_max": 305, "left_min": 180, "left_max": 520 },
+    "purchase_account_field": { "title": "Text23", "control_type": "Edit", "top_min": 545, "top_max": 600, "left_min": 180, "left_max": 520, "optional": true },
+    "invoice_number_field": { "title": "Text26", "control_type": "Edit", "top_min": 280, "top_max": 340, "left_min": 1100, "left_max": 1450 },
+    "invoice_date_field": { "title": "Text27", "control_type": "Edit", "top_min": 280, "top_max": 340, "left_min": 1450, "left_max": 1630 },
+    "due_date_field": { "title": "Text42", "control_type": "Edit", "top_min": 550, "top_max": 605, "left_min": 1100, "left_max": 1300 },
+    "round_off_field": { "title": "Text32", "control_type": "Edit", "top_min": 380, "top_max": 435, "left_min": 1100, "left_max": 1340, "optional": true },
+    "remarks_field": { "title": "Text43", "control_type": "Edit", "top_min": 585, "top_max": 635, "left_min": 1100, "left_max": 1600 },
+    "total_amount_field": null,
+    "gen_entries_button": { "title": "Gen. Entries", "control_type": "Button", "top_min": 530, "top_max": 610, "left_min": 1680, "left_max": 1910, "optional": true },
+    "save_button": { "title": "Save", "control_type": "Button", "top_min": 130, "top_max": 200, "left_min": 1080, "left_max": 1220 },
+    "cancel_button": { "title": " Clear", "control_type": "Button", "top_min": 130, "top_max": 200, "left_min": 1190, "left_max": 1320, "optional": true }
+  },
+  "purchase_details": {
+    "open_button": { "title": "Purchase Details", "control_type": "Button", "top_min": 380, "top_max": 465, "left_min": 1680, "left_max": 1910 },
+    "gs_indicator_field": { "title": "Text2", "control_type": "Edit", "top_min": 510, "top_max": 560, "left_min": 120, "left_max": 170 },
+    "hsn_sac_field": { "title": "Text3", "control_type": "Edit", "top_min": 510, "top_max": 560, "left_min": 195, "left_max": 310 },
+    "description_field": { "title": "Text4", "control_type": "Edit", "top_min": 510, "top_max": 560, "left_min": 390, "left_max": 630 },
+    "quantity_field": { "title": "Text5", "control_type": "Edit", "top_min": 510, "top_max": 560, "left_min": 690, "left_max": 880 },
+    "uom_field": { "title": "Text6", "control_type": "Edit", "top_min": 510, "top_max": 560, "left_min": 885, "left_max": 960 },
+    "rate_field": { "title": "Text7", "control_type": "Edit", "top_min": 510, "top_max": 560, "left_min": 985, "left_max": 1190 },
+    "taxable_value_field": { "title": "Text8", "control_type": "Edit", "top_min": 510, "top_max": 560, "left_min": 1195, "left_max": 1410 },
+    "igst_rate_field": { "title": "Text2", "control_type": "Edit", "top_min": 505, "top_max": 545, "left_min": 1500, "left_max": 1640 },
+    "cgst_rate_field": { "title": "Text4", "control_type": "Edit", "top_min": 540, "top_max": 580, "left_min": 1500, "left_max": 1640 },
+    "sgst_rate_field": { "title": "Text6", "control_type": "Edit", "top_min": 575, "top_max": 612, "left_min": 1500, "left_max": 1640 },
+    "cess_rate_field": { "title": "Text8", "control_type": "Edit", "top_min": 608, "top_max": 645, "left_min": 1500, "left_max": 1640 },
+    "itc_eligibility_field": { "title": "Text10", "control_type": "Edit", "top_min": 710, "top_max": 755, "left_min": 1640, "left_max": 1730 },
+    "add_row_button": { "title": "Add", "control_type": "Button", "top_min": 980, "top_max": 1050, "left_min": 115, "left_max": 250 },
+    "back_button": { "title": "Back", "control_type": "Button", "top_min": 980, "top_max": 1050, "left_min": 825, "left_max": 970 }
+  },
+  "line_grid": {
+    "entry_mode": "purchase_details_subform",
+    "grid_container": { "title": "Purchase Details", "control_type": "Button", "top_min": 380, "top_max": 465, "left_min": 1680, "left_max": 1910 },
+    "add_row_button": { "title": "Add", "control_type": "Button", "top_min": 980, "top_max": 1050, "left_min": 115, "left_max": 250, "optional": true },
+    "row_next_key": "{ENTER}",
+    "cell_next_key": "{TAB}",
+    "columns_order": ["item_code", "description", "quantity", "unit_price", "tax_rate", "line_total"]
+  },
+  "attachment": {
+    "attach_button": { "title": "Attachments", "control_type": "Button", "top_min": 970, "top_max": 1055, "left_min": 390, "left_max": 590 },
+    "dialog_title_re": ".*Open.*"
+  },
+  "confirmation": {
+    "popup_confirm_buttons": ["Ok", "OK", "Yes", "Proceed"],
+    "blocking_dialog_titles": ["Validation Message", "Application Message"],
+    "voucher_number_field": { "title": "Text5", "control_type": "Edit", "top_min": 120, "top_max": 180, "left_min": 1400, "left_max": 1620 },
+    "voucher_regex": "(?:Voucher\\s*(?:No|Number|#)?\\s*[:\\-]?\\s*)([A-Z0-9\\-/]+)|^([A-Z0-9\\-/]+)$"
+  }
+}
